@@ -1,14 +1,15 @@
 {
-"id" : 3,
-"schema" : 1,
-"isForced" : false,
-"noOfPackages" : 1,
-"packages" : [
-   {
-       "coreApp" : "2.1.1",
-       "coreBootloader" : "0.0.0",
-       "companionApp" : "10.0.0",
-        "companionBootloader" : "0.0.0",
-        "filename" : "Tirex_esp_10_0_0.bin" 
-   }]
+ "id": 4,
+ "schema": 1,
+ "isForced": false,
+ "noOfPackages": 1,
+ "packages": [
+  {
+   "coreApp": "2.1.1",
+   "coreBootloader": "0.0.0",
+   "companionApp": "5.0.0",
+   "companionBootloader": "0.0.0",
+   "filename": "Tirex_esp_5_0_0.bin"
+  }
+ ]
 }
