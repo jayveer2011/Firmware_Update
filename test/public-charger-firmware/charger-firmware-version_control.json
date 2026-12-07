@@ -5,11 +5,11 @@
  "noOfPackages": 1,
  "packages": [
   {
-   "coreApp": "2.1.2",
+   "coreApp": "2.1.1",
    "coreBootloader": "0.0.0",
-   "companionApp": "5.0.6",
+   "companionApp": "5.0.7",
    "companionBootloader": "0.0.0",
-   "filename": "Tirex_esp_5_0_6_km35_2_1_2.bin"
+   "filename": "Tirex_esp_5_0_7.bin"
   }
  ]
 }
