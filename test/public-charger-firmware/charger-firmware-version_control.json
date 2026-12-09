@@ -1,5 +1,5 @@
 {
- "id": 9,
+ "id": 10,
  "schema": 1,
  "isForced": false,
  "noOfPackages": 1,
@@ -9,7 +9,7 @@
    "coreBootloader": "0.0.0",
    "companionApp": "5.0.7",
    "companionBootloader": "0.0.0",
-   "filename": "Tirex_esp_5_0_7_km35_2_1_2.bin"
+   "filename": "Tirex_esp_5_0_7.bin"
   }
  ]
 }
