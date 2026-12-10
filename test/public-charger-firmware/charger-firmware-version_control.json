@@ -1,15 +1,15 @@
 {
- "id": 10,
+ "id": 11,
  "schema": 1,
  "isForced": false,
  "noOfPackages": 1,
  "packages": [
   {
-   "coreApp": "2.1.2",
+   "coreApp": "2.1.3",
    "coreBootloader": "0.0.0",
    "companionApp": "5.0.7",
    "companionBootloader": "0.0.0",
-   "filename": "Tirex_esp_5_0_7.bin"
+   "filename": "Tirex_km_2_1_3.bin"
   }
  ]
 }
